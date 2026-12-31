@@ -1,6 +1,6 @@
 # Testers wanted
 
-816 requests from people on GitHub whose project needs a machine they don’t own. 568 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+817 requests from people on GitHub whose project needs a machine they don’t own. 570 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -16,27 +16,27 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Mac
 
+- [Deux prises, un nom. Laquelle écouterais-tu en premier ? · Raccord 1.2 beta](https://github.com/Kinoscopy/raccord/issues/1), for raccord
 - [VoiceOver on a Mac, Narrator or NVDA on Windows](https://github.com/draconitic-labs/wisp/issues/7), for wisp
 - [Does Zytto install on your computer? Mac and Windows](https://github.com/webinadvance/zytto/issues/26), for zytto
 - [Logitech Litra Glow: looking for USB testers on macOS and Linux](https://github.com/mineiro/gaffer/issues/1), for gaffer
 - [Does the 2026-12-30 build start with Metal on macOS 13–26?](https://github.com/yorgunkral31/UnleashedRecomp/issues/2), for UnleashedRecomp
-- [Mac app for the PS VR2 that uses threshold-wine-xr](https://github.com/NikNakk/threshold-wine-xr/issues/1), for threshold-wine-xr
 
 ### Windows
 
+- [招募 10 位 Garmin 用户体验 CarbonTrack · Looking for 10 Garmin testers](https://github.com/Beace/CarbonTrack/issues/6), for CarbonTrack
 - [Can a restarted coding agent recover its reply without sending it twice?](https://github.com/PHY041/agent-to-agent-messaging/issues/84), for agent-to-agent-messaging
 - [ASUS ROG without Armoury Crate / Tester gesucht: ASUS ROG ohne Armoury Crate](https://github.com/aquasense-products/RGB-Unifier/issues/8), for RGB-Unifier
 - [Compass 0.6.8 desktop installation](https://github.com/gjg102472-crypto/Compass-Continuity-Results/issues/3), for Compass-Continuity-Results
 - [Clean Windows VM install and feature checks](https://github.com/6sEvEn-420/Audriva/issues/23), for Audriva
-- [Try the Windows and Linux apps](https://github.com/nullrid3r/HeatMapHero/issues/6), for HeatMapHero
 
 ### Linux
 
 - [Can you get from installation to your first song?](https://github.com/Noelka1234/yam/issues/17), for yam
 - [Orbita OS — looking for early beta testers](https://github.com/nexusstartup1-create/orbita-os/issues/1), for orbita-os
 - [DLSS on Linux](https://github.com/All-ENN/ReCasted/issues/28), for ReCasted
+- [Try the Windows and Linux apps](https://github.com/nullrid3r/HeatMapHero/issues/6), for HeatMapHero
 - [Quality Assurance](https://github.com/Shichen-Ding/lexicat/issues/12), for lexicat
-- [OpenOars 0.5 beta: testers wanted / hledáme testery](https://github.com/machr458-source/OpenOars/issues/2), for OpenOars
 
 ### iPhone or iPad
 
@@ -44,7 +44,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Developers and testers for this early beta](https://github.com/CrisMSM/raulisil/issues/1), for raulisil
 - [macOS and iOS versions: plan](https://github.com/BeBanana1/Seaglass/issues/362), for Seaglass
 - [Test the Ghost Detector demo and work on it with us](https://github.com/aarpotech1/captain-ricks-ghost-detector-demo/issues/1), for captain-ricks-ghost-detector-demo
-- [iPhone (Safari), WebGPU speed and memory](https://github.com/decitre/lmlite/issues/245), for lmlite
+- [Reproduce L.U.K.A.S. benchmarks and compare with OpenClaw and Hermes](https://github.com/issahareb/Lukas_autonom/issues/110), for Lukas\\_autonom
 
 ### Android
 
@@ -56,11 +56,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### NVIDIA
 
+- [OpenOars 0.5 beta: testers wanted / hledáme testery](https://github.com/machr458-source/OpenOars/issues/2), for OpenOars
 - [NVIDIA or Intel cards](https://github.com/gameanimeking-coder/InkChange/issues/1), for InkChange
 - [Nvidia cards on Linux](https://github.com/akhan157/pane/issues/34), for pane
 - [Linux testers wanted for Nightly 05 (Radeon, GeForce, Steam Deck, Arc)](https://github.com/itzwayago/VIctory-Tux/issues/3), for VIctory-Tux
 - [Verify pipeline and tensor parallelism on two NVIDIA GPUs (Tokamak v14.6.0 / main)](https://github.com/BSODsystem32/Tokamak/issues/39), for Tokamak
-- [VI.CE 0.1.0 RC1 — NVIDIA GPU](https://github.com/ICUMADETHIS/VI.CE/issues/1), for VI.CE
 
 ### AMD
 
@@ -154,26 +154,26 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Read one translation as a native speaker](https://github.com/vilaksh01/Owly-Bot/issues/3), for Owly-Bot
 - [Check the translations](https://github.com/digitalworkhorse-ai/opencourseauthor/issues/2), for opencourseauthor
 
-### German
-
-- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
-- [Translations: native speakers needed for 10 languages](https://github.com/WMP/immich-sudo/issues/1), for immich-sudo
-- [Check the interface in your language](https://github.com/nabeelbaghoor/ananas/issues/3), for ananas
-- [Have native speakers check the language packs](https://github.com/espetro/gato-tts/issues/2), for gato-tts
-
 ### French
 
+- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
+- [Check the interface in your language](https://github.com/nabeelbaghoor/ananas/issues/3), for ananas
 - [Ui: Have native speakers read the French and both Portugueses before the first release](https://github.com/G-Lore/lilivy-jewelry-studio/issues/211), for lilivy-jewelry-studio
-- [French translation: a native speaker's review of the menus and Settings](https://github.com/Zanttux/text3/issues/993), for text3
+- [Have native speakers check the language packs](https://github.com/espetro/gato-tts/issues/2), for gato-tts
+
+### German
+
+- [Translations: native speakers needed for 10 languages](https://github.com/WMP/immich-sudo/issues/1), for immich-sudo
 - [Review the German, Spanish, French, Polish and Slovak texts](https://github.com/danielsebesta/encrypt/issues/62), for encrypt
-- [Native English speakers: proofread the English manuals and interface](https://github.com/d3fqon/ArrMada/issues/3), for ArrMada
+- [Native-speaker review of the line-items translations (parked until a client asks)](https://github.com/TinyPhi/OpenWind/issues/1435), for OpenWind
+- [Review one translated research summary](https://github.com/Lattivane/quantum-intelligence/issues/11), for quantum-intelligence
 
 ### Portuguese
 
 - [Native speakers: is this the right word for "Answer"?](https://github.com/sam34makes/numglot/issues/4), for numglot
 - [HX-452: A native speaker of Portuguese and one of Spanish read the bestiary texts before release](https://github.com/OFA-Tech/HelixCore-HytaleMod/issues/23), for HelixCore-HytaleMod
-- [Review one translated research summary](https://github.com/Lattivane/quantum-intelligence/issues/11), for quantum-intelligence
 - [Which languages can you review? Call for native speakers](https://github.com/BajKasum/PromptPrinter/issues/566), for PromptPrinter
+- [Review the Brazilian Portuguese translation as a native speaker](https://github.com/AlvaroDlhz/friendzz/issues/20), for friendzz
 
 ### Chinese
 
@@ -191,10 +191,10 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Italian
 
-- [Native-speaker review of the line-items translations (parked until a client asks)](https://github.com/TinyPhi/OpenWind/issues/1435), for OpenWind
 - [Native speakers: check Korean, French, Spanish and Italian output](https://github.com/nekonotego/shengfang/issues/27), for shengfang
 - [Wanted: native speakers, one per language](https://github.com/CodeByHaamza/case-39/issues/2), for case-39
 - [Native-speaker review: German, French, Spanish, Brazilian Portuguese, Italian](https://github.com/jandolecekk/claude-usage-widget/issues/54), for claude-usage-widget
+- [i18n: native-speaker review of the new French, Spanish, Italian and Turkish strings](https://github.com/umutcantezgel-cpu/Starpi/issues/66), for Starpi
 
 ### Hindi
 
@@ -219,10 +219,10 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Turkish
 
-- [i18n: native-speaker review of the new French, Spanish, Italian and Turkish strings](https://github.com/umutcantezgel-cpu/Starpi/issues/66), for Starpi
 - [Check a keyboard layout (Italian, Portuguese, Turkish, Polish, ...) and report wrong or missing keys](https://github.com/namanwtf/kaon/issues/1), for kaon
 - [Native speaker review: Turkish translation](https://github.com/Vasicica/CoMic/issues/6), for CoMic
 - [Native speaker review for the other translated READMEs](https://github.com/yatuk/multi-model-orchestra/issues/5), for multi-model-orchestra
+- [Native speakers: help fix the translations](https://github.com/kalidatuna/leadhound/issues/2), for leadhound
 
 ### Japanese
 
