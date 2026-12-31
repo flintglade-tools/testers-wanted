@@ -145,21 +145,21 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-290 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+291 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
+- [Read one page in Chinese, Korean, Vietnamese, Turkish or Spanish](https://github.com/flintglade-tools/testers-wanted/issues/2), for testers-wanted
 - [Texts: the German, Dutch, Italian and Spanish wordings want a reading by a native speaker](https://github.com/timayz/timada/issues/1201), for timada
 - [Read one translation as a native speaker](https://github.com/vilaksh01/Owly-Bot/issues/3), for Owly-Bot
 - [Check the translations](https://github.com/digitalworkhorse-ai/opencourseauthor/issues/2), for opencourseauthor
-- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
 
 ### German
 
+- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
 - [Translations: native speakers needed for 10 languages](https://github.com/WMP/immich-sudo/issues/1), for immich-sudo
 - [Check the interface in your language](https://github.com/nabeelbaghoor/ananas/issues/3), for ananas
 - [Have native speakers check the language packs](https://github.com/espetro/gato-tts/issues/2), for gato-tts
-- [Give the German barracks tooltip a native-speaker review](https://github.com/djeada/Standard-of-Iron/issues/1810), for Standard-of-Iron
 
 ### French
 
@@ -203,30 +203,30 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Check the Hindi, Malayalam and Tamil text](https://github.com/Sym-jay/WildID/issues/39), for WildID
 - [Hindi + Tamil reminder templates: native-speaker review](https://github.com/Tamilselvan-1906/vasuli-assistant/issues/5), for vasuli-assistant
 
+### Korean
+
+- [No native speaker has checked the Korean text, so it may sound wrong to the players who read it](https://github.com/JaneJeon/poker-night/issues/20), for poker-night
+- [Localization: support popular languages (native speakers wanted!)](https://github.com/souhhcong/antigravity-context-intelligence/issues/58), for antigravity-context-intelligence
+- [Read the Korean site (한국어)](https://github.com/MarcoDeliaBot/freeduet/issues/676), for freeduet
+- [Native speaker review of the translations](https://github.com/qiral/gitgud/issues/137), for gitgud
+
 ### Russian
 
 - [Recurrence word packs need a native speaker's review](https://github.com/igan-project/yuga/issues/509), for yuga
 - [Call for native speakers: help check the word lists in 11 languages](https://github.com/TristanUlrich/slurguard/issues/12), for slurguard
-- [Localization: support popular languages (native speakers wanted!)](https://github.com/souhhcong/antigravity-context-intelligence/issues/58), for antigravity-context-intelligence
 - [Translations: native-speaker review needed / Übersetzungen prüfen](https://github.com/JonasVerzockt/Romme/issues/2), for Romme
-
-### Korean
-
-- [No native speaker has checked the Korean text, so it may sound wrong to the players who read it](https://github.com/JaneJeon/poker-night/issues/20), for poker-night
-- [Read the Korean site (한국어)](https://github.com/MarcoDeliaBot/freeduet/issues/676), for freeduet
-- [Native speaker review of the translations](https://github.com/qiral/gitgud/issues/137), for gitgud
-- [Native speaker review for the other translated READMEs](https://github.com/yatuk/multi-model-orchestra/issues/5), for multi-model-orchestra
+- [Review README translations as a native speaker](https://github.com/CooLSavaSs/glyphbridge/issues/1), for glyphbridge
 
 ### Turkish
 
 - [i18n: native-speaker review of the new French, Spanish, Italian and Turkish strings](https://github.com/umutcantezgel-cpu/Starpi/issues/66), for Starpi
 - [Check a keyboard layout (Italian, Portuguese, Turkish, Polish, ...) and report wrong or missing keys](https://github.com/namanwtf/kaon/issues/1), for kaon
 - [Native speaker review: Turkish translation](https://github.com/Vasicica/CoMic/issues/6), for CoMic
-- [Native speakers: help fix the translations](https://github.com/kalidatuna/leadhound/issues/2), for leadhound
+- [Native speaker review for the other translated READMEs](https://github.com/yatuk/multi-model-orchestra/issues/5), for multi-model-orchestra
 
 ### Japanese
 
 - [Get native speaker reviews of the language packs](https://github.com/outlier-hq/bloopy/issues/104), for bloopy
-- [Review README translations as a native speaker](https://github.com/CooLSavaSs/glyphbridge/issues/1), for glyphbridge
 - [Review the interface translations (native speakers wanted)](https://github.com/HsiangNianian/alcyo/issues/285), for alcyo
 - [Translations: review an existing language as a native speaker](https://github.com/zabuton-app/meguri/issues/504), for meguri
+- [Native-speaker review of the French and Japanese strings](https://github.com/lhassa8/ferrokit/issues/5), for ferrokit
