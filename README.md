@@ -1,6 +1,6 @@
 # Testers wanted
 
-816 requests from people on GitHub whose project needs a machine they don’t own. 571 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+816 requests from people on GitHub whose project needs a machine they don’t own. 568 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
