@@ -1,6 +1,6 @@
 # Testers wanted
 
-817 requests from people on GitHub whose project needs a machine they don’t own. 570 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+819 requests from people on GitHub whose project needs a machine they don’t own. 573 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -24,11 +24,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Windows
 
+- [AMD testers wanted (Windows and Linux) / hledáme testery s kartou AMD](https://github.com/machr458-source/OpenOars/issues/3), for OpenOars
+- [Tabriz GTA v1 test build](https://github.com/vgo1387/tabriz-gta/issues/1), for tabriz-gta
 - [招募 10 位 Garmin 用户体验 CarbonTrack · Looking for 10 Garmin testers](https://github.com/Beace/CarbonTrack/issues/6), for CarbonTrack
 - [Can a restarted coding agent recover its reply without sending it twice?](https://github.com/PHY041/agent-to-agent-messaging/issues/84), for agent-to-agent-messaging
 - [ASUS ROG without Armoury Crate / Tester gesucht: ASUS ROG ohne Armoury Crate](https://github.com/aquasense-products/RGB-Unifier/issues/8), for RGB-Unifier
-- [Compass 0.6.8 desktop installation](https://github.com/gjg102472-crypto/Compass-Continuity-Results/issues/3), for Compass-Continuity-Results
-- [Clean Windows VM install and feature checks](https://github.com/6sEvEn-420/Audriva/issues/23), for Audriva
 
 ### Linux
 
@@ -51,16 +51,16 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Looking for 12 Android beta testers](https://github.com/marcellomassardo-collab/mc-parrot/issues/1), for mc-parrot
 - [20 Tester für den Play Store gesucht / 20](https://github.com/schnebeck/stico-photo-frame/issues/1), for stico-photo-frame
 - [Google Play testers wanted (Android, about two weeks)](https://github.com/cosmoslab58/box-breathing/issues/5), for box-breathing
-- [15 alpha builds (Cleanroot v0.8.1-cleanroot-alpha)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
+- [15 alpha builds (Cleanroot v0.8.2-cleanroot-alpha)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
 - [Android testers wanted: help us get Pumperly on Google Play](https://github.com/GeiserX/Pumperly/issues/291), for Pumperly
 
 ### NVIDIA
 
-- [OpenOars 0.5 beta: testers wanted / hledáme testery](https://github.com/machr458-source/OpenOars/issues/2), for OpenOars
 - [NVIDIA or Intel cards](https://github.com/gameanimeking-coder/InkChange/issues/1), for InkChange
 - [Nvidia cards on Linux](https://github.com/akhan157/pane/issues/34), for pane
 - [Linux testers wanted for Nightly 05 (Radeon, GeForce, Steam Deck, Arc)](https://github.com/itzwayago/VIctory-Tux/issues/3), for VIctory-Tux
 - [Verify pipeline and tensor parallelism on two NVIDIA GPUs (Tokamak v14.6.0 / main)](https://github.com/BSODsystem32/Tokamak/issues/39), for Tokamak
+- [VI.CE 0.1.0 RC1 — NVIDIA GPU](https://github.com/ICUMADETHIS/VI.CE/issues/1), for VI.CE
 
 ### AMD
 
@@ -108,6 +108,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### TV or media box
 
+- [Firmware 14.00 or higher / Se buscan betatesters: firmware 14.00 o superior](https://github.com/dsancalm/ps5-force-120hz/issues/27), for ps5-force-120hz
 - [Native Samsung TV (Tizen) Support](https://github.com/tuvalo/tv-companion-for-bluos/issues/1), for tv-companion-for-bluos
 - [Validate the draft ESPHome bridge on real hardware](https://github.com/andrewljf001/hdmi-switch-voice-control/issues/1), for hdmi-switch-voice-control
 
@@ -145,7 +146,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-291 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+292 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
@@ -161,19 +162,19 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Ui: Have native speakers read the French and both Portugueses before the first release](https://github.com/G-Lore/lilivy-jewelry-studio/issues/211), for lilivy-jewelry-studio
 - [Have native speakers check the language packs](https://github.com/espetro/gato-tts/issues/2), for gato-tts
 
+### Portuguese
+
+- [Languages: native speakers wanted to read the translations](https://github.com/yannicschuller/flowplan/issues/1998), for flowplan
+- [Native speakers: is this the right word for "Answer"?](https://github.com/sam34makes/numglot/issues/4), for numglot
+- [HX-452: A native speaker of Portuguese and one of Spanish read the bestiary texts before release](https://github.com/OFA-Tech/HelixCore-HytaleMod/issues/23), for HelixCore-HytaleMod
+- [Review one translated research summary](https://github.com/Lattivane/quantum-intelligence/issues/11), for quantum-intelligence
+
 ### German
 
 - [Translations: native speakers needed for 10 languages](https://github.com/WMP/immich-sudo/issues/1), for immich-sudo
 - [Review the German, Spanish, French, Polish and Slovak texts](https://github.com/danielsebesta/encrypt/issues/62), for encrypt
 - [Native-speaker review of the line-items translations (parked until a client asks)](https://github.com/TinyPhi/OpenWind/issues/1435), for OpenWind
-- [Review one translated research summary](https://github.com/Lattivane/quantum-intelligence/issues/11), for quantum-intelligence
-
-### Portuguese
-
-- [Native speakers: is this the right word for "Answer"?](https://github.com/sam34makes/numglot/issues/4), for numglot
-- [HX-452: A native speaker of Portuguese and one of Spanish read the bestiary texts before release](https://github.com/OFA-Tech/HelixCore-HytaleMod/issues/23), for HelixCore-HytaleMod
-- [Which languages can you review? Call for native speakers](https://github.com/BajKasum/PromptPrinter/issues/566), for PromptPrinter
-- [Review the Brazilian Portuguese translation as a native speaker](https://github.com/AlvaroDlhz/friendzz/issues/20), for friendzz
+- [German: native-speaker review of the call view](https://github.com/linedesk/linedesk/issues/367), for linedesk
 
 ### Chinese
 
@@ -189,19 +190,19 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Native-speaker review of the Persian, Arabic and Spanish READMEs](https://github.com/VarionDev/Varion-AI/issues/10), for Varion-AI
 - [Native-speaker review: Egyptian vocabulary table](https://github.com/a01094283456-coder/maharat-arabic-agent-skills/issues/5), for maharat-arabic-agent-skills
 
-### Italian
-
-- [Native speakers: check Korean, French, Spanish and Italian output](https://github.com/nekonotego/shengfang/issues/27), for shengfang
-- [Wanted: native speakers, one per language](https://github.com/CodeByHaamza/case-39/issues/2), for case-39
-- [Native-speaker review: German, French, Spanish, Brazilian Portuguese, Italian](https://github.com/jandolecekk/claude-usage-widget/issues/54), for claude-usage-widget
-- [i18n: native-speaker review of the new French, Spanish, Italian and Turkish strings](https://github.com/umutcantezgel-cpu/Starpi/issues/66), for Starpi
-
 ### Hindi
 
 - [Check the Hindi translation with a native speaker](https://github.com/uniqueopensource/wikeep/issues/11), for wikeep
 - [Check the translations as a native speaker](https://github.com/mitarthpathak/Swasthya-Neeti/issues/6), for Swasthya-Neeti
 - [Check the Hindi, Malayalam and Tamil text](https://github.com/Sym-jay/WildID/issues/39), for WildID
 - [Hindi + Tamil reminder templates: native-speaker review](https://github.com/Tamilselvan-1906/vasuli-assistant/issues/5), for vasuli-assistant
+
+### Italian
+
+- [Which languages can you review? Call for native speakers](https://github.com/BajKasum/PromptPrinter/issues/566), for PromptPrinter
+- [Native speakers: check Korean, French, Spanish and Italian output](https://github.com/nekonotego/shengfang/issues/27), for shengfang
+- [Wanted: native speakers, one per language](https://github.com/CodeByHaamza/case-39/issues/2), for case-39
+- [Native-speaker review: German, French, Spanish, Brazilian Portuguese, Italian](https://github.com/jandolecekk/claude-usage-widget/issues/54), for claude-usage-widget
 
 ### Korean
 
@@ -219,14 +220,14 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Turkish
 
+- [i18n: native-speaker review of the new French, Spanish, Italian and Turkish strings](https://github.com/umutcantezgel-cpu/Starpi/issues/66), for Starpi
 - [Check a keyboard layout (Italian, Portuguese, Turkish, Polish, ...) and report wrong or missing keys](https://github.com/namanwtf/kaon/issues/1), for kaon
 - [Native speaker review: Turkish translation](https://github.com/Vasicica/CoMic/issues/6), for CoMic
 - [Native speaker review for the other translated READMEs](https://github.com/yatuk/multi-model-orchestra/issues/5), for multi-model-orchestra
-- [Native speakers: help fix the translations](https://github.com/kalidatuna/leadhound/issues/2), for leadhound
 
-### Japanese
+### Polish
 
-- [Get native speaker reviews of the language packs](https://github.com/outlier-hq/bloopy/issues/104), for bloopy
-- [Review the interface translations (native speakers wanted)](https://github.com/HsiangNianian/alcyo/issues/285), for alcyo
-- [Translations: review an existing language as a native speaker](https://github.com/zabuton-app/meguri/issues/504), for meguri
-- [Native-speaker review of the French and Japanese strings](https://github.com/lhassa8/ferrokit/issues/5), for ferrokit
+- [Native speakers: check the Polish, Romanian, Portuguese and Spanish screens](https://github.com/Ennyw/kc-kitchen-check/issues/13), for kc-kitchen-check
+- [Letters: native speaker review of the Polish, Dutch and Spanish GDPR letters](https://github.com/SomnaiseResearch/tarnblau/issues/13), for tarnblau
+- [Native-speaker review of the Polish report text](https://github.com/JExcellence/privalint/issues/162), for privalint
+- [Native-speaker review: Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Czech](https://github.com/brokoskokoli/lumaflip/issues/21), for lumaflip
