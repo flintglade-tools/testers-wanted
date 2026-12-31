@@ -1,6 +1,6 @@
 # Testers wanted
 
-822 requests from people on GitHub whose project needs a machine they don’t own. 577 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+816 requests from people on GitHub whose project needs a machine they don’t own. 571 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -28,15 +28,15 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [ASUS ROG without Armoury Crate / Tester gesucht: ASUS ROG ohne Armoury Crate](https://github.com/aquasense-products/RGB-Unifier/issues/8), for RGB-Unifier
 - [Compass 0.6.8 desktop installation](https://github.com/gjg102472-crypto/Compass-Continuity-Results/issues/3), for Compass-Continuity-Results
 - [Clean Windows VM install and feature checks](https://github.com/6sEvEn-420/Audriva/issues/23), for Audriva
-- [Does Kiwilaser work on your Pandora Box?](https://github.com/Kiwi-Laser/installer/issues/2), for installer
+- [Try the Windows and Linux apps](https://github.com/nullrid3r/HeatMapHero/issues/6), for HeatMapHero
 
 ### Linux
 
 - [Can you get from installation to your first song?](https://github.com/Noelka1234/yam/issues/17), for yam
 - [Orbita OS — looking for early beta testers](https://github.com/nexusstartup1-create/orbita-os/issues/1), for orbita-os
 - [DLSS on Linux](https://github.com/All-ENN/ReCasted/issues/28), for ReCasted
-- [Try the Windows and Linux apps](https://github.com/nullrid3r/HeatMapHero/issues/6), for HeatMapHero
 - [Quality Assurance](https://github.com/Shichen-Ding/lexicat/issues/12), for lexicat
+- [OpenOars 0.5 beta: testers wanted / hledáme testery](https://github.com/machr458-source/OpenOars/issues/2), for OpenOars
 
 ### iPhone or iPad
 
@@ -48,27 +48,27 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Android
 
-- [Android: can an SMS login code reach the agent through a protected reference?](https://github.com/mnemonto/muse-login-wall-research/issues/1), for muse-login-wall-research
 - [Looking for 12 Android beta testers](https://github.com/marcellomassardo-collab/mc-parrot/issues/1), for mc-parrot
 - [20 Tester für den Play Store gesucht / 20](https://github.com/schnebeck/stico-photo-frame/issues/1), for stico-photo-frame
 - [Google Play testers wanted (Android, about two weeks)](https://github.com/cosmoslab58/box-breathing/issues/5), for box-breathing
 - [15 alpha builds (Cleanroot v0.8.1-cleanroot-alpha)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
+- [Android testers wanted: help us get Pumperly on Google Play](https://github.com/GeiserX/Pumperly/issues/291), for Pumperly
 
 ### NVIDIA
 
-- [OpenOars 0.5 beta: testers wanted / hledáme testery](https://github.com/machr458-source/OpenOars/issues/2), for OpenOars
 - [NVIDIA or Intel cards](https://github.com/gameanimeking-coder/InkChange/issues/1), for InkChange
 - [Nvidia cards on Linux](https://github.com/akhan157/pane/issues/34), for pane
 - [Linux testers wanted for Nightly 05 (Radeon, GeForce, Steam Deck, Arc)](https://github.com/itzwayago/VIctory-Tux/issues/3), for VIctory-Tux
 - [Verify pipeline and tensor parallelism on two NVIDIA GPUs (Tokamak v14.6.0 / main)](https://github.com/BSODsystem32/Tokamak/issues/39), for Tokamak
+- [VI.CE 0.1.0 RC1 — NVIDIA GPU](https://github.com/ICUMADETHIS/VI.CE/issues/1), for VI.CE
 
 ### AMD
 
-- [HDR, two or more screens, AMD and Intel graphics](https://github.com/oledrest/oledrest/issues/1), for oledrest
 - [Call for AMD GPU testers — win\\_amd64 ROCm 7.2.1 (cp312) wheel](https://github.com/mechagdynia/custom-rasterizer-rocm/issues/4), for custom-rasterizer-rocm
 - [Experimental Pixal3D support for macOS Apple Silicon and AMD Linux](https://github.com/DrHepa/modly-pixal3d-extension/issues/23), for modly-pixal3d-extension
 - [LarpHelper v0.2.0 — Windows 10/11 + NVIDIA/AMD](https://github.com/Halfect/LarpHelper/issues/1), for LarpHelper
 - [AMD Radeon on Linux (ROCm), with and without Docker](https://github.com/Rogala/fooocus-nogradio/issues/1), for fooocus-nogradio
+- [v0.1.4 — what setups should ARGUS cover?](https://github.com/PeppeBeard/argus/issues/1), for argus
 
 ### Intel graphics
 
@@ -88,7 +88,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Run rattle-doctor on your machine (especially WSL2)](https://github.com/Zdgsd/rattle-doctor/issues/1), for rattle-doctor
 - [Will try it on a Raspberry Pi?](https://github.com/BBASHI-Labs/bbashi-chat/issues/1), for bbashi-chat
 - [Encompute 0.3.8 on your machine](https://github.com/BAder82t/Encompute/issues/57), for Encompute
-- [Help us fill the USB compatibility list](https://github.com/oscarlosu-lab/USBAnywhere/issues/33), for USBAnywhere
+- [Raspberry Pi](https://github.com/arminfabritzek/WatchMyBirds/issues/192), for WatchMyBirds
 
 ### Home Assistant
 
@@ -117,6 +117,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [A second IPC271 battery/solar camera reference unit](https://github.com/MarcoFilius/lsc-camera-local/issues/2), for lsc-camera-local
 - [Google Play release needs 12 testers for 14 days](https://github.com/PhilippMundhenk/finderscope/issues/9), for finderscope
 - [Call for volunteer testers: help Shreddro reach Google Play (12 testers needed)](https://github.com/aixasz/Shreddro/issues/1), for Shreddro
+- [Help us fill the USB compatibility list](https://github.com/oscarlosu-lab/USBAnywhere/issues/33), for USBAnywhere
 
 ### Printer
 
@@ -141,3 +142,91 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Controller](https://github.com/openwave-studio/opendj/issues/1485), for opendj
 - [Honest feedback, DAW compatibility and workflow improvements](https://github.com/davidblackstorm-ai/Open-Duck/issues/2), for Open-Duck
 - [Looking for electronic-drum testers](https://github.com/Codewriter90x/HitTheKit/issues/27), for HitTheKit
+
+## Native speakers wanted
+
+290 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+
+### Spanish
+
+- [Texts: the German, Dutch, Italian and Spanish wordings want a reading by a native speaker](https://github.com/timayz/timada/issues/1201), for timada
+- [Read one translation as a native speaker](https://github.com/vilaksh01/Owly-Bot/issues/3), for Owly-Bot
+- [Check the translations](https://github.com/digitalworkhorse-ai/opencourseauthor/issues/2), for opencourseauthor
+- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
+
+### German
+
+- [Translations: native speakers needed for 10 languages](https://github.com/WMP/immich-sudo/issues/1), for immich-sudo
+- [Check the interface in your language](https://github.com/nabeelbaghoor/ananas/issues/3), for ananas
+- [Have native speakers check the language packs](https://github.com/espetro/gato-tts/issues/2), for gato-tts
+- [Give the German barracks tooltip a native-speaker review](https://github.com/djeada/Standard-of-Iron/issues/1810), for Standard-of-Iron
+
+### French
+
+- [Ui: Have native speakers read the French and both Portugueses before the first release](https://github.com/G-Lore/lilivy-jewelry-studio/issues/211), for lilivy-jewelry-studio
+- [French translation: a native speaker's review of the menus and Settings](https://github.com/Zanttux/text3/issues/993), for text3
+- [Review the German, Spanish, French, Polish and Slovak texts](https://github.com/danielsebesta/encrypt/issues/62), for encrypt
+- [Native English speakers: proofread the English manuals and interface](https://github.com/d3fqon/ArrMada/issues/3), for ArrMada
+
+### Portuguese
+
+- [Native speakers: is this the right word for "Answer"?](https://github.com/sam34makes/numglot/issues/4), for numglot
+- [HX-452: A native speaker of Portuguese and one of Spanish read the bestiary texts before release](https://github.com/OFA-Tech/HelixCore-HytaleMod/issues/23), for HelixCore-HytaleMod
+- [Review one translated research summary](https://github.com/Lattivane/quantum-intelligence/issues/11), for quantum-intelligence
+- [Which languages can you review? Call for native speakers](https://github.com/BajKasum/PromptPrinter/issues/566), for PromptPrinter
+
+### Chinese
+
+- [Review the Traditional Chinese README as a native speaker](https://github.com/ApoorvSaxena0109/runthere/issues/12), for runthere
+- [Review the Hindi and Chinese UI strings (native speakers)](https://github.com/md4401/Survival-Guide-offline-/issues/22), for Survival-Guide-offline-
+- [Native-speaker review: Zhihu, V2EX and Juejin section](https://github.com/ikooq/launchscore/issues/9), for launchscore
+- [Native-speaker review of the Chinese (Simplified) pattern list](https://github.com/nudarofficial/humanize/issues/4), for humanize
+
+### Arabic
+
+- [Add Arabic (ar) localization with native-speaker translation and RTL check](https://github.com/fossasia/badgemagic-app/issues/2096), for badgemagic-app
+- [Internationalisation follow-ups: native-speaker review and RTL polish](https://github.com/jesusgarrigues/botesplit/issues/15), for botesplit
+- [Native-speaker review of the Persian, Arabic and Spanish READMEs](https://github.com/VarionDev/Varion-AI/issues/10), for Varion-AI
+- [Native-speaker review: Egyptian vocabulary table](https://github.com/a01094283456-coder/maharat-arabic-agent-skills/issues/5), for maharat-arabic-agent-skills
+
+### Italian
+
+- [Native-speaker review of the line-items translations (parked until a client asks)](https://github.com/TinyPhi/OpenWind/issues/1435), for OpenWind
+- [Native speakers: check Korean, French, Spanish and Italian output](https://github.com/nekonotego/shengfang/issues/27), for shengfang
+- [Wanted: native speakers, one per language](https://github.com/CodeByHaamza/case-39/issues/2), for case-39
+- [Native-speaker review: German, French, Spanish, Brazilian Portuguese, Italian](https://github.com/jandolecekk/claude-usage-widget/issues/54), for claude-usage-widget
+
+### Hindi
+
+- [Check the Hindi translation with a native speaker](https://github.com/uniqueopensource/wikeep/issues/11), for wikeep
+- [Check the translations as a native speaker](https://github.com/mitarthpathak/Swasthya-Neeti/issues/6), for Swasthya-Neeti
+- [Check the Hindi, Malayalam and Tamil text](https://github.com/Sym-jay/WildID/issues/39), for WildID
+- [Hindi + Tamil reminder templates: native-speaker review](https://github.com/Tamilselvan-1906/vasuli-assistant/issues/5), for vasuli-assistant
+
+### Russian
+
+- [Recurrence word packs need a native speaker's review](https://github.com/igan-project/yuga/issues/509), for yuga
+- [Call for native speakers: help check the word lists in 11 languages](https://github.com/TristanUlrich/slurguard/issues/12), for slurguard
+- [Localization: support popular languages (native speakers wanted!)](https://github.com/souhhcong/antigravity-context-intelligence/issues/58), for antigravity-context-intelligence
+- [Translations: native-speaker review needed / Übersetzungen prüfen](https://github.com/JonasVerzockt/Romme/issues/2), for Romme
+
+### Korean
+
+- [No native speaker has checked the Korean text, so it may sound wrong to the players who read it](https://github.com/JaneJeon/poker-night/issues/20), for poker-night
+- [Read the Korean site (한국어)](https://github.com/MarcoDeliaBot/freeduet/issues/676), for freeduet
+- [Native speaker review of the translations](https://github.com/qiral/gitgud/issues/137), for gitgud
+- [Native speaker review for the other translated READMEs](https://github.com/yatuk/multi-model-orchestra/issues/5), for multi-model-orchestra
+
+### Turkish
+
+- [i18n: native-speaker review of the new French, Spanish, Italian and Turkish strings](https://github.com/umutcantezgel-cpu/Starpi/issues/66), for Starpi
+- [Check a keyboard layout (Italian, Portuguese, Turkish, Polish, ...) and report wrong or missing keys](https://github.com/namanwtf/kaon/issues/1), for kaon
+- [Native speaker review: Turkish translation](https://github.com/Vasicica/CoMic/issues/6), for CoMic
+- [Native speakers: help fix the translations](https://github.com/kalidatuna/leadhound/issues/2), for leadhound
+
+### Japanese
+
+- [Get native speaker reviews of the language packs](https://github.com/outlier-hq/bloopy/issues/104), for bloopy
+- [Review README translations as a native speaker](https://github.com/CooLSavaSs/glyphbridge/issues/1), for glyphbridge
+- [Review the interface translations (native speakers wanted)](https://github.com/HsiangNianian/alcyo/issues/285), for alcyo
+- [Translations: review an existing language as a native speaker](https://github.com/zabuton-app/meguri/issues/504), for meguri
