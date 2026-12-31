@@ -1,6 +1,6 @@
 # Testers wanted
 
-820 requests from people on GitHub whose project needs a machine they don’t own. 572 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+824 requests from people on GitHub whose project needs a machine they don’t own. 576 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -24,11 +24,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Windows
 
+- [Help wanted: finish testing BreezyAim on real Windows PCs](https://github.com/mmmatt-dev/BreezyAim/issues/73), for BreezyAim
 - [AMD testers wanted (Windows and Linux) / hledáme testery s kartou AMD](https://github.com/machr458-source/OpenOars/issues/3), for OpenOars
 - [Tabriz GTA v1 test build](https://github.com/vgo1387/tabriz-gta/issues/1), for tabriz-gta
 - [招募 10 位 Garmin 用户体验 CarbonTrack · Looking for 10 Garmin testers](https://github.com/Beace/CarbonTrack/issues/6), for CarbonTrack
 - [Can a restarted coding agent recover its reply without sending it twice?](https://github.com/PHY041/agent-to-agent-messaging/issues/84), for agent-to-agent-messaging
-- [ASUS ROG without Armoury Crate / Tester gesucht: ASUS ROG ohne Armoury Crate](https://github.com/aquasense-products/RGB-Unifier/issues/8), for RGB-Unifier
 
 ### Linux
 
@@ -48,7 +48,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Android
 
-- [Cleanroot 2 v0.9.0 (15 symbol-only builds; 488 verified)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
+- [Cleanroot 2 v0.9.1 (15 symbol-only builds; 488 verified)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
 - [Kilonova, an Android launcher (test for test welcome)](https://github.com/bezeza/Kilonova/issues/423), for Kilonova
 - [Looking for 12 Android beta testers](https://github.com/marcellomassardo-collab/mc-parrot/issues/1), for mc-parrot
 - [20 Tester für den Play Store gesucht / 20](https://github.com/schnebeck/stico-photo-frame/issues/1), for stico-photo-frame
@@ -64,11 +64,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### AMD
 
+- [The battery display is untested on a real laptop](https://github.com/hu-nadam0607/milkyway-shell/issues/3), for milkyway-shell
 - [Call for AMD GPU testers — win\\_amd64 ROCm 7.2.1 (cp312) wheel](https://github.com/mechagdynia/custom-rasterizer-rocm/issues/4), for custom-rasterizer-rocm
 - [Experimental Pixal3D support for macOS Apple Silicon and AMD Linux](https://github.com/DrHepa/modly-pixal3d-extension/issues/23), for modly-pixal3d-extension
 - [LarpHelper v0.2.0 — Windows 10/11 + NVIDIA/AMD](https://github.com/Halfect/LarpHelper/issues/1), for LarpHelper
 - [AMD Radeon on Linux (ROCm), with and without Docker](https://github.com/Rogala/fooocus-nogradio/issues/1), for fooocus-nogradio
-- [v0.1.4 — what setups should ARGUS cover?](https://github.com/PeppeBeard/argus/issues/1), for argus
 
 ### Intel graphics
 
@@ -100,11 +100,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### VR headset
 
+- [ASUS ROG without Armoury Crate / Tester gesucht: ASUS ROG ohne Armoury Crate](https://github.com/aquasense-products/RGB-Unifier/issues/8), for RGB-Unifier
 - [Other headsets and desktops](https://github.com/coreytyhurst/headset-charge-indicator/issues/6), for headset-charge-indicator
 - [Try VoxShift, break it, get credited](https://github.com/Metrix187/voxshift/issues/6), for voxshift
 - [Expand COMPATIBILITY.md with USB Mics & Meeting Apps](https://github.com/FJLYLeoQiu/ConfAudioHub/issues/8), for ConfAudioHub
 - [Zy poszukiwani /](https://github.com/Grayekk/wattwatch/issues/1), for wattwatch
-- [Quest 3/3S or Steam Frame, with an Apple Silicon Mac](https://github.com/arealjim/frame-stream/issues/1), for frame-stream
 
 ### TV or media box
 
