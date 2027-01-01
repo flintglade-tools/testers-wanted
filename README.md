@@ -1,6 +1,6 @@
 # Testers wanted
 
-830 requests from people on GitHub whose project needs a machine they don’t own. 579 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+832 requests from people on GitHub whose project needs a machine they don’t own. 580 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -16,23 +16,23 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Mac
 
+- [Android, Linux on ARM64, Mac, older PCs and CRTs](https://github.com/deaconblue5/GunRun/issues/67), for GunRun
 - [Deux prises, un nom. Laquelle écouterais-tu en premier ? · Raccord 1.2 beta](https://github.com/Kinoscopy/raccord/issues/1), for raccord
 - [VoiceOver on a Mac, Narrator or NVDA on Windows](https://github.com/draconitic-labs/wisp/issues/7), for wisp
 - [Does Zytto install on your computer? Mac and Windows](https://github.com/webinadvance/zytto/issues/26), for zytto
 - [Logitech Litra Glow: looking for USB testers on macOS and Linux](https://github.com/mineiro/gaffer/issues/1), for gaffer
-- [Does the 2026-12-30 build start with Metal on macOS 13–26?](https://github.com/yorgunkral31/UnleashedRecomp/issues/2), for UnleashedRecomp
 
 ### Windows
 
+- [And contributors: BloodRhymes 0.10.0](https://github.com/missionctrlbiz/bloodrhymes/issues/2), for bloodrhymes
 - [Help wanted: finish testing BreezyAim on real Windows PCs](https://github.com/mmmatt-dev/BreezyAim/issues/73), for BreezyAim
 - [AMD testers wanted (Windows and Linux) / hledáme testery s kartou AMD](https://github.com/machr458-source/OpenOars/issues/3), for OpenOars
 - [Tabriz GTA v1 test build](https://github.com/vgo1387/tabriz-gta/issues/1), for tabriz-gta
 - [招募 10 位 Garmin 用户体验 CarbonTrack · Looking for 10 Garmin testers](https://github.com/Beace/CarbonTrack/issues/6), for CarbonTrack
-- [Can a restarted coding agent recover its reply without sending it twice?](https://github.com/PHY041/agent-to-agent-messaging/issues/84), for agent-to-agent-messaging
 
 ### Linux
 
-- [Haswell and Bay Trail](https://github.com/ilgrad/beignet/issues/1), for beignet
+- [Can a restarted coding agent recover its reply without sending it twice?](https://github.com/PHY041/agent-to-agent-messaging/issues/84), for agent-to-agent-messaging
 - [Can you get from installation to your first song?](https://github.com/Noelka1234/yam/issues/17), for yam
 - [Orbita OS — looking for early beta testers](https://github.com/nexusstartup1-create/orbita-os/issues/1), for orbita-os
 - [DLSS on Linux](https://github.com/All-ENN/ReCasted/issues/28), for ReCasted
@@ -48,11 +48,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Android
 
+- [Download and test Ustaad Karachi on Android](https://github.com/naveedse/ustaad-karachi/issues/1), for ustaad-karachi
 - [Cleanroot 2 v0.9.1 (15 symbol-only builds; 488 verified)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
 - [Kilonova, an Android launcher (test for test welcome)](https://github.com/bezeza/Kilonova/issues/423), for Kilonova
 - [Looking for 12 Android beta testers](https://github.com/marcellomassardo-collab/mc-parrot/issues/1), for mc-parrot
 - [20 Tester für den Play Store gesucht / 20](https://github.com/schnebeck/stico-photo-frame/issues/1), for stico-photo-frame
-- [Google Play testers wanted (Android, about two weeks)](https://github.com/cosmoslab58/box-breathing/issues/5), for box-breathing
 
 ### NVIDIA
 
@@ -130,11 +130,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Car or bike
 
-- [F-series BMW with original NBT (iDrive 4)](https://github.com/simex31/nbt-dash-advanced/issues/3), for nbt-dash-advanced
 - [The PonyPulse flasher](https://github.com/Deathstars/PonyPulse-S550-IPC-Firmware/issues/2), for PonyPulse-S550-IPC-Firmware
 - [AutoCAN has never been on a real car](https://github.com/lewisQ17/autocan/issues/2), for autocan
 - [2.0.0rc2, installs next to the original integration](https://github.com/bartolije/ha-porscheconnect/issues/75), for ha-porscheconnect
 - [Enphase, SolarEdge, Tesla Powerwall, Fronius, Modbus TCP, Home Assistant & MQTT](https://github.com/thoughtpunch/solar-monitor/issues/5), for solar-monitor
+- [Android testers wanted: simulator and read-only OBD compatibility](https://github.com/damunozx123-debug/vehicle-forge-x/issues/20), for vehicle-forge-x
 
 ### Audio gear
 
@@ -146,7 +146,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-297 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+298 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
