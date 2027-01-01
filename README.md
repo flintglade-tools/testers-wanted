@@ -1,6 +1,6 @@
 # Testers wanted
 
-824 requests from people on GitHub whose project needs a machine they don’t own. 576 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+825 requests from people on GitHub whose project needs a machine they don’t own. 576 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -40,8 +40,8 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### iPhone or iPad
 
+- [iPhone and iPad testers wanted · Check the TestFlight experience](https://github.com/Kit3713/AgentMeter/issues/26), for AgentMeter
 - [Help wanted: SwiftUI testing and feedback on a food & symptom diary](https://github.com/katiale902/eatingkat/issues/27), for eatingkat
-- [Developers and testers for this early beta](https://github.com/CrisMSM/raulisil/issues/1), for raulisil
 - [macOS and iOS versions: plan](https://github.com/BeBanana1/Seaglass/issues/362), for Seaglass
 - [Test the Ghost Detector demo and work on it with us](https://github.com/aarpotech1/captain-ricks-ghost-detector-demo/issues/1), for captain-ricks-ghost-detector-demo
 - [Reproduce L.U.K.A.S. benchmarks and compare with OpenClaw and Hermes](https://github.com/issahareb/Lukas_autonom/issues/110), for Lukas\\_autonom
@@ -146,7 +146,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-296 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+295 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
