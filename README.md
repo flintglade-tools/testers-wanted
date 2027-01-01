@@ -1,6 +1,6 @@
 # Testers wanted
 
-826 requests from people on GitHub whose project needs a machine they don’t own. 577 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+830 requests from people on GitHub whose project needs a machine they don’t own. 579 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -32,11 +32,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Linux
 
+- [Haswell and Bay Trail](https://github.com/ilgrad/beignet/issues/1), for beignet
 - [Can you get from installation to your first song?](https://github.com/Noelka1234/yam/issues/17), for yam
 - [Orbita OS — looking for early beta testers](https://github.com/nexusstartup1-create/orbita-os/issues/1), for orbita-os
 - [DLSS on Linux](https://github.com/All-ENN/ReCasted/issues/28), for ReCasted
 - [Try the Windows and Linux apps](https://github.com/nullrid3r/HeatMapHero/issues/6), for HeatMapHero
-- [Quality Assurance](https://github.com/Shichen-Ding/lexicat/issues/12), for lexicat
 
 ### iPhone or iPad
 
@@ -56,11 +56,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### NVIDIA
 
+- [AMD, NVIDIA, several screens, scaling, other distributions](https://github.com/Jasmin-Patel-2110/blood-island/issues/1), for blood-island
 - [NVIDIA or Intel cards](https://github.com/gameanimeking-coder/InkChange/issues/1), for InkChange
 - [Nvidia cards on Linux](https://github.com/akhan157/pane/issues/34), for pane
 - [Linux testers wanted for Nightly 05 (Radeon, GeForce, Steam Deck, Arc)](https://github.com/itzwayago/VIctory-Tux/issues/3), for VIctory-Tux
 - [Verify pipeline and tensor parallelism on two NVIDIA GPUs (Tokamak v14.6.0 / main)](https://github.com/BSODsystem32/Tokamak/issues/39), for Tokamak
-- [VI.CE 0.1.0 RC1 — NVIDIA GPU](https://github.com/ICUMADETHIS/VI.CE/issues/1), for VI.CE
 
 ### AMD
 
@@ -93,10 +93,10 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 ### Home Assistant
 
 - [Real Switcher, Shelly, Sensibo and SolarEdge devices · מחפשים בודקים](https://github.com/yonatan-langer83/gesher/issues/16), for gesher
-- [How does 3.5.3 work on your soundbar?](https://github.com/osk2/yamaha-soundbar/issues/71), for yamaha-soundbar
 - [DIYLess thermostat on stock firmware](https://github.com/BarBaar44/Cloudless-Multiroom-Thermostat/issues/541), for Cloudless-Multiroom-Thermostat
 - [ET-Core Starter beta — five ESP32 and Home Assistant](https://github.com/mantiz010/ET-Core/issues/1), for ET-Core
 - [Aeolus as a Home Assistant app](https://github.com/WiFiGUY512/aeolus/issues/1), for aeolus
+- [Kamoer F4 Pro with Home Assistant](https://github.com/ThalesThales69/kamoer-f4-home-assistant/issues/1), for kamoer-f4-home-assistant
 
 ### VR headset
 
@@ -146,7 +146,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-295 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+297 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
@@ -220,10 +220,10 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Turkish
 
+- [Turkish: read by a native speaker](https://github.com/rechenblock/tax-engine/issues/5), for tax-engine
 - [Check a keyboard layout (Italian, Portuguese, Turkish, Polish, ...) and report wrong or missing keys](https://github.com/namanwtf/kaon/issues/1), for kaon
 - [Native speaker review: Turkish translation](https://github.com/Vasicica/CoMic/issues/6), for CoMic
 - [Native speakers: help fix the translations](https://github.com/kalidatuna/leadhound/issues/2), for leadhound
-- [Native speakers: review the translation of your language](https://github.com/firstfu/Liftoff/issues/2), for Liftoff
 
 ### Japanese
 
