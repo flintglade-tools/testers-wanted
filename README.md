@@ -1,6 +1,6 @@
 # Testers wanted
 
-838 requests from people on GitHub whose project needs a machine they don’t own. 583 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+838 requests from people on GitHub whose project needs a machine they don’t own. 584 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -146,7 +146,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-301 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+302 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
@@ -155,19 +155,19 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 - [Review the Spanish](https://github.com/ericcurtin/falatide/issues/3), for falatide
 - [Have native speakers read the Coach's new wording](https://github.com/JacobStephens2/patzer/issues/26), for patzer
 
-### French
-
-- [Check the translations](https://github.com/digitalworkhorse-ai/opencourseauthor/issues/2), for opencourseauthor
-- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
-- [Check the interface in your language](https://github.com/nabeelbaghoor/ananas/issues/3), for ananas
-- [Ui: Have native speakers read the French and both Portugueses before the first release](https://github.com/G-Lore/lilivy-jewelry-studio/issues/211), for lilivy-jewelry-studio
-
 ### German
 
+- [Have native speakers read the German and Arabic texts](https://github.com/0xPixelNinja/loosetype/issues/54), for loosetype
 - [Texts: the German, Dutch, Italian and Spanish wordings want a reading by a native speaker](https://github.com/timayz/timada/issues/1201), for timada
-- [Translations: native speakers needed for 10 languages](https://github.com/WMP/immich-sudo/issues/1), for immich-sudo
+- [Check the translations](https://github.com/digitalworkhorse-ai/opencourseauthor/issues/2), for opencourseauthor
+- [Have native speakers review the translations of the native dashboard](https://github.com/game-scrobbler/gs-playnite/issues/205), for gs-playnite
+
+### French
+
+- [Check the interface in your language](https://github.com/nabeelbaghoor/ananas/issues/3), for ananas
+- [Ui: Have native speakers read the French and both Portugueses before the first release](https://github.com/G-Lore/lilivy-jewelry-studio/issues/211), for lilivy-jewelry-studio
 - [Have native speakers check the language packs](https://github.com/espetro/gato-tts/issues/2), for gato-tts
-- [Review the German, Spanish, French, Polish and Slovak texts](https://github.com/danielsebesta/encrypt/issues/62), for encrypt
+- [French translation: a native speaker's review of the menus and Settings](https://github.com/Zanttux/text3/issues/993), for text3
 
 ### Portuguese
 
@@ -227,7 +227,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Polish
 
+- [Review the German, Spanish, French, Polish and Slovak texts](https://github.com/danielsebesta/encrypt/issues/62), for encrypt
 - [Native speakers: check the Polish, Romanian, Portuguese and Spanish screens](https://github.com/Ennyw/kc-kitchen-check/issues/13), for kc-kitchen-check
 - [Letters: native speaker review of the Polish, Dutch and Spanish GDPR letters](https://github.com/SomnaiseResearch/tarnblau/issues/13), for tarnblau
 - [Native-speaker review of the Polish report text](https://github.com/JExcellence/privalint/issues/162), for privalint
-- [Native-speaker review: Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Czech](https://github.com/brokoskokoli/lumaflip/issues/21), for lumaflip
