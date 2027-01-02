@@ -1,6 +1,6 @@
 # Testers wanted
 
-838 requests from people on GitHub whose project needs a machine they don’t own. 585 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+837 requests from people on GitHub whose project needs a machine they don’t own. 584 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -48,11 +48,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Android
 
-- [Melnikov Dream for Android 12+ — 20 beta testers wanted / Ищем 20 тестировщиков](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/issues/1), for MELNIKOV-MUSIC-PLAYER
 - [Device testers wanted · Try a lesson offline on a phone or tablet](https://github.com/kyzelkreates/4P3X-ChemQuest/issues/2), for 4P3X-ChemQuest
 - [Download and test Ustaad Karachi on Android](https://github.com/naveedse/ustaad-karachi/issues/1), for ustaad-karachi
 - [Cleanroot 2 v0.9.1 (15 symbol-only builds; 488 verified)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
 - [Kilonova, an Android launcher (test for test welcome)](https://github.com/bezeza/Kilonova/issues/423), for Kilonova
+- [Looking for 12 Android beta testers](https://github.com/marcellomassardo-collab/mc-parrot/issues/1), for mc-parrot
 
 ### NVIDIA
 
@@ -146,7 +146,7 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ## Native speakers wanted
 
-300 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
+301 people want their translation read by someone who grew up with the language. [Search by language](https://flintglade.com/testers-wanted/languages/).
 
 ### Spanish
 
