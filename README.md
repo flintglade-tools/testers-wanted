@@ -1,6 +1,6 @@
 # Testers wanted
 
-837 requests from people on GitHub whose project needs a machine they don’t own. 584 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
+838 requests from people on GitHub whose project needs a machine they don’t own. 583 have had no reply. [Search the whole list by what you have](https://flintglade.com/testers-wanted/).
 
 These are strangers’ programs. Try them in a container, a virtual machine or a spare account.
 
@@ -48,11 +48,11 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Android
 
+- [Need 11 Android testers for Synthia SiQ closed testing](https://github.com/DeezDevelopes/antigravity-sdk-full-examples/issues/2), for antigravity-sdk-full-examples
 - [Device testers wanted · Try a lesson offline on a phone or tablet](https://github.com/kyzelkreates/4P3X-ChemQuest/issues/2), for 4P3X-ChemQuest
 - [Download and test Ustaad Karachi on Android](https://github.com/naveedse/ustaad-karachi/issues/1), for ustaad-karachi
 - [Cleanroot 2 v0.9.1 (15 symbol-only builds; 488 verified)](https://github.com/Roboct424/cleanroot/issues/1), for cleanroot
 - [Kilonova, an Android launcher (test for test welcome)](https://github.com/bezeza/Kilonova/issues/423), for Kilonova
-- [Looking for 12 Android beta testers](https://github.com/marcellomassardo-collab/mc-parrot/issues/1), for mc-parrot
 
 ### NVIDIA
 
@@ -178,10 +178,10 @@ The same list as data: [list.json](https://flintglade.com/testers-wanted/list.js
 
 ### Chinese
 
+- [Check the Chinese translation with a native speaker](https://github.com/uniqueopensource/wikeep/issues/153), for wikeep
 - [Taiwanese Mandarin with zhuyin, for Winnie-the-Pooh (徵求台灣讀者校對注音)](https://github.com/flintglade-tools/testers-wanted/issues/3), for testers-wanted
 - [Review the Traditional Chinese README as a native speaker](https://github.com/ApoorvSaxena0109/runthere/issues/12), for runthere
 - [Review the Hindi and Chinese UI strings (native speakers)](https://github.com/md4401/Survival-Guide-offline-/issues/22), for Survival-Guide-offline-
-- [Native-speaker review: Zhihu, V2EX and Juejin section](https://github.com/ikooq/launchscore/issues/9), for launchscore
 
 ### Arabic
 
